@@ -1,0 +1,223 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Birthday Story</title><style>
+body {
+  background: linear-gradient(135deg,#ffb6c1,#ffd6e7,#ffc2d1);
+  background-size: 400% 400%;
+  animation: gradientMove 12s ease infinite;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg,#ffd6e7,#ffc2d1);
+  overflow: hidden;
+}
+
+.screen {
+  display: none;
+  height: 100vh;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  padding: 20px;
+  box-sizing: border-box;
+  animation: fade 0.8s ease;
+}
+
+.active {
+  display: flex;
+}
+
+.card {
+  backdrop-filter: blur(10px);
+  border: 2px solid rgba(255,255,255,0.4);
+  background: white;
+  padding: 25px;
+  border-radius: 25px;
+  max-width: 500px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+img {
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  transition: transform 0.4s ease;
+  width: 250px;
+  max-width: 90%;
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+
+h1 {
+  color: #d63384;
+}
+
+p {
+  font-size: 20px;
+  line-height: 1.8;
+  color: #333;
+}
+
+button {
+  margin-top: 20px;
+  padding: 14px 28px;
+  border: none;
+  border-radius: 14px;
+  background: #ff4d88;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 18px rgba(255,77,136,0.35);
+  background: #e63973;
+}
+
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+img:hover {
+  transform: scale(1.03);
+}
+
+.card::before {
+  content: "✨";
+  position: absolute;
+  top: -12px;
+  right: 15px;
+  font-size: 24px;
+}
+
+.card {
+  position: relative;
+}
+
+h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+  text-shadow: 0 3px 10px rgba(214,51,132,0.2);
+}
+
+p {
+  font-weight: 500;
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+</style></head><body><!-- SCREEN 1 --><div class="screen active">
+  <div class="card">
+    <img src="https://ibb.co/FSzPT0H">
+    <button onclick="njekiko()">Open ✨</button>
+  </div>
+</div><!-- SCREEN 2 --><div class="screen">
+  <div class="card">
+    <p>
+      Pand pand pand pand ,2007 May 19 nu , Sreebu Annanu 2nd kutti undayi 🥳🤩
+    </p>
+    <button onclick="njekiko()">Next</button>
+  </div>
+</div><!-- SCREEN 3 --><div class="screen">
+  <div class="card">
+    <img src="https://ibb.co/pvWJFsqX">
+    <button onclick="njekiko()">Next</button>
+  </div>
+</div><!-- SCREEN 4 --><div class="screen">
+  <div class="card">
+    <p>
+      A kuttii oru kazhivu eriyaval ahnu 🔥.<br><br>
+      Abhinayam 🎬, prasangam 🎤<br>
+      (kanathe padichu parayune ahne 😶‍🌫️)
+    </p>
+    <button onclick="njekiko()">Next</button>
+  </div>
+</div><!-- SCREEN 5 --><div class="screen">
+  <div class="card">
+    <img src="https://ibb.co/27Wwmjzv">
+    <button onclick="njekiko()">Next</button>
+  </div>
+</div><!-- SCREEN 6 --><div class="screen">
+  <div class="card">
+    <p>
+      Ee kutti valarnu valarnu valiya koch ayi,
+      college ethi 🧑‍🎓<br><br>
+      Inn 19 vayasayi
+      (kilaviyayi 🧓)
+    </p>
+    <button onclick="njekiko()">Next</button>
+  </div>
+</div><!-- SCREEN 7 --><div class="screen">
+  <div class="card">
+    <img src="https://ibb.co/v4S7chGd">
+    <button onclick="njekiko()">Next</button>
+  </div>
+</div><!-- SCREEN 8 --><div class="screen">
+  <div class="card">
+    <p>
+      Kuttikk kurachu mandatharam 🤦,<br>
+      kure oola chalikal 🙆 ahnu
+      ippol kayil ullath.
+    </p>
+    <button onclick="njekiko()">Next</button>
+  </div>
+</div><!-- SCREEN 9 --><div class="screen">
+  <div class="card">
+    <img src="https://ibb.co/Q797KwBT">
+    <button onclick="njekiko()">Next</button>
+  </div>
+</div><!-- SCREEN 10 --><div class="screen">
+  <div class="card">
+    <h1>For My Best Friend Sravya 🤍</h1><p>
+  Oke,Oke njan bore akunila 😌<br><br>
+
+  Iniyum orupad cinemakal kanan pattate ✨,<br>
+  orupad panipurim ,<br>
+  redvelvet cakum ,<br>
+  ishtamulla food okke thinan pattate 🥰<br><br>
+
+  Orupad puuchakuutikale kittate 😺<br><br>
+
+  Ennum happy ayit irikan pattate 🥳😇
+</p>
+
+<button onclick="njekiko()">Ivide onn nekiye💖</button>
+
+  </div>
+</div><!-- SCREEN 11 --><div class="screen">
+  <div class="card">
+    <img src="https://ibb.co/RkGF17nQ">
+    <h1>Happy Birthday 🎂</h1>
+  </div>
+</div><script>
+const screens = document.querySelectorAll('.screen');
+let currentScreen = 0;
+
+function nextScreen() {
+  screens[currentScreen].classList.remove('active');
+  currentScreen++;
+  screens[currentScreen].classList.add('active');
+}
+</script></body>
+</html>
